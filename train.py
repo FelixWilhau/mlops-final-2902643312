@@ -40,7 +40,7 @@ def train_model(X_train, y_train):
 
     model = RandomForestClassifier(
         n_estimators=50,
-        max_depth=10,
+        max_depth=2,
         random_state=42
     )
 
